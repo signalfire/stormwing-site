@@ -276,3 +276,11 @@ footer.site small { color: var(--muted); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .cloud, .island { display: none; }
 }
+
+/* Apple's official App Store badge */
+.store-badge { display: inline-block; line-height: 0; border-radius: 10px; transition: transform .15s ease; }
+.store-badge img { height: 56px; width: auto; display: block; }
+.store-badge:hover { transform: translateY(-2px); }
+.tempest .store-badge { margin-top: 14px; }
+.tempest .store-badge img { height: 48px; }
+@media (prefers-reduced-motion: reduce) { .store-badge:hover { transform: none; } }
